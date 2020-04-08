@@ -1,6 +1,6 @@
 Repository rules
 
-# Ramas
+## Ramas
 
 Se tienen dos ramas permanentes que son las ramas **Master** y **develop**. Los desarrolladores usarán otras ramas para trabajar en:
 
