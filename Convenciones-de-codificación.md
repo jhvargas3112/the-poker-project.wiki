@@ -1,0 +1,1 @@
+## Se seguiran las reglas de estilo de Google para Java. Lea el contenido del siguiente enlace: [Google Java Style Guide](https://google.github.io/styleguide/javaguide.html). Es posible que algna vez sea necesario saltarse estas reglas de estilo, si existe una buena razón para ello.
