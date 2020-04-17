@@ -10,6 +10,8 @@ Se tienen dos ramas permanentes que son **Master** y **develop**. Los desarrolla
 
 Por lo tanto los nombres de las ramas para nuevas tareas deben tener el formato **task/<nueva_tarea>**, mientras que las ramas para nuevas características deben tener el formato **feature/<nueva_característica>**
 
+Las ramas para los test deben tener el formato test/<nombre_test> y las ramas para investigar (spikes) spike/<nombre_spike>
+
 Las nuevas ramas de trabajo se deben crear a partir de la rama **develop**. Es obligatorio tener la rama **develop** actualizada, por lo que se recomienda hacer **pull** cada vez que un desarrollador se ponga en marcha a trabajar.
 
 ## Commits
