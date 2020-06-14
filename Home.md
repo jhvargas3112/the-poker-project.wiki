@@ -1,1 +1,1 @@
-Welcome to the the-poker-project wiki!
+¡Bienvenido a la wiki de proyecto the-poker-project!
